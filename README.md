@@ -1,0 +1,1 @@
+# Sistema-de-Gerenciamento-de-Opera-es-A-reas
