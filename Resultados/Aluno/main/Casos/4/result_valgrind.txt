@@ -1,0 +1,15 @@
+==130648== Memcheck, a memory error detector
+==130648== Copyright (C) 2002-2017, and GNU GPL'd, by Julian Seward et al.
+==130648== Using Valgrind-3.18.1 and LibVEX; rerun with -h for copyright info
+==130648== Command: Resultados/Aluno/main/prog Resultados/Aluno/main/Casos/4
+==130648== Parent PID: 130647
+==130648== 
+==130648== 
+==130648== HEAP SUMMARY:
+==130648==     in use at exit: 0 bytes in 0 blocks
+==130648==   total heap usage: 56 allocs, 56 frees, 12,384 bytes allocated
+==130648== 
+==130648== All heap blocks were freed -- no leaks are possible
+==130648== 
+==130648== For lists of detected and suppressed errors, rerun with: -s
+==130648== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

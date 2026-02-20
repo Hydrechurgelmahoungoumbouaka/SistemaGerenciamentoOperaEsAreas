@@ -1,0 +1,447 @@
+- Arquivo de configuração encontrado!
+ - Arquivos header necessários do professor existem na pasta Includes
+ - Arquivos objetos necessários do professor existem na pasta Gabarito-obj.
+
+#######################################
+ALUNO: Aluno
+#######################################
+
+CRIANDO O DIRETÓRIO DE RESULTADO PARA Aluno:
+ - Diretório Resultados/Aluno criado com sucesso!
+ - Diretório Resultados/Aluno/main criado com sucesso!
+ - Diretório Resultados/Aluno/completo criado com sucesso!
+ - Diretório Resultados/Aluno/fila criado com sucesso!
+ - Diretório Resultados/Aluno/reserva criado com sucesso!
+ - Diretório Resultados/Aluno/economica criado com sucesso!
+ - Arquivos criados: ok!
+
+CHECKANDO OS ARQUIVOS DO ALUNO:
+ - Arquivo esperado 'Respostas/Aluno/economica.c' encontrado!
+ - Arquivo esperado 'Respostas/Aluno/economica.h' encontrado!
+ - Arquivo esperado 'Respostas/Aluno/fila.c' encontrado!
+ - Arquivo esperado 'Respostas/Aluno/fila.h' encontrado!
+ - Arquivo esperado 'Respostas/Aluno/main.c' encontrado!
+ - Arquivo esperado 'Respostas/Aluno/reserva.c' encontrado!
+ - Arquivo esperado 'Respostas/Aluno/reserva.h' encontrado!
+ - Arquivos esperados enviados: Ok!
+
+COPIANDO OS ARQUIVOS PARA A PASTA DE RESULTADO DO ALUNO:
+ - Pasta main:
+ - Copiando os Casos de teste para a pasta Resultados/Aluno/main
+ - Copiando os Includes/economica.h Includes/fila.h Includes/reserva.h do professor para a pasta Resultados/Aluno/main
+ - Copiando os Includes/*.o do professor para a pasta Resultados/Aluno/main
+ - Removendo o main.o do professor da pasta Resultados/Aluno/main
+ - Copiando o Respostas/Aluno/main.c do aluno para a pasta Resultados/Aluno/main
+ - Pasta completo:
+ - Copiando os Casos de teste para a pasta Resultados/Aluno/completo
+ - Copiando os Respostas/Aluno/economica.c do aluno para a pasta Resultados/Aluno/completo
+ - Copiando os Respostas/Aluno/economica.h do aluno para a pasta Resultados/Aluno/completo
+ - Copiando os Respostas/Aluno/fila.c do aluno para a pasta Resultados/Aluno/completo
+ - Copiando os Respostas/Aluno/fila.h do aluno para a pasta Resultados/Aluno/completo
+ - Copiando os Respostas/Aluno/main.c do aluno para a pasta Resultados/Aluno/completo
+ - Copiando os Respostas/Aluno/reserva.c do aluno para a pasta Resultados/Aluno/completo
+ - Copiando os Respostas/Aluno/reserva.h do aluno para a pasta Resultados/Aluno/completo
+ - Pasta fila:
+ - Copiando os Casos de teste para a pasta Resultados/Aluno/fila
+ - Copiando os Includes/economica.h Includes/fila.h Includes/reserva.h do professor para a pasta Resultados/Aluno/fila
+ - Copiando os Includes/*.o do professor para a pasta Resultados/Aluno/fila
+ - Removendo o fila.o do professor da pasta Resultados/Aluno/fila
+ - Copiando o Respostas/Aluno/fila.c do aluno para a pasta Resultados/Aluno/fila
+ - Pasta reserva:
+ - Copiando os Casos de teste para a pasta Resultados/Aluno/reserva
+ - Copiando os Includes/economica.h Includes/fila.h Includes/reserva.h do professor para a pasta Resultados/Aluno/reserva
+ - Copiando os Includes/*.o do professor para a pasta Resultados/Aluno/reserva
+ - Removendo o reserva.o do professor da pasta Resultados/Aluno/reserva
+ - Copiando o Respostas/Aluno/reserva.c do aluno para a pasta Resultados/Aluno/reserva
+ - Pasta economica:
+ - Copiando os Casos de teste para a pasta Resultados/Aluno/economica
+ - Copiando os Includes/economica.h Includes/fila.h Includes/reserva.h do professor para a pasta Resultados/Aluno/economica
+ - Copiando os Includes/*.o do professor para a pasta Resultados/Aluno/economica
+ - Removendo o economica.o do professor da pasta Resultados/Aluno/economica
+ - Copiando o Respostas/Aluno/economica.c do aluno para a pasta Resultados/Aluno/economica
+ - Copiando Arquivos Extras do Aluno:
+ - Copiando Respostas/Aluno/aeronave.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/aeronave.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/data.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/data.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/executiva.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/executiva.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/gerencia.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/gerencia.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/listaAeronave.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/listaAeronave.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/listaPassageiro.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/listaPassageiro.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/listaTripulante.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/listaTripulante.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/listaVoo.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/listaVoo.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/passageiro.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/passageiro.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/prime.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/prime.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/tripulante.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/tripulante.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/voo.c para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/voo.c para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/aeronave.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/aeronave.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/data.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/data.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/executiva.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/executiva.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/gerencia.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/gerencia.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/listaAeronave.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/listaAeronave.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/listaPassageiro.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/listaPassageiro.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/listaTripulante.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/listaTripulante.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/listaVoo.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/listaVoo.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/passageiro.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/passageiro.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/prime.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/prime.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/tripulante.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/tripulante.h para Resultados/Aluno/completo
+ - Copiando Respostas/Aluno/voo.h para Resultados/Aluno/main
+ - Copiando Respostas/Aluno/voo.h para Resultados/Aluno/completo
+ - Arquivos copiados: ok!
+
+COMPILANDO OS ARQUIVOS NA PASTA DE RESULTADO DO ALUNO:
+ - Compilação dos arquivos do aluno na pasta main ok!
+ - Arquivo de output gerado: Resultados/Aluno/main/result_compilation.txt
+ - Compilação dos arquivos do aluno na pasta completo ok!
+ - Arquivo de output gerado: Resultados/Aluno/completo/result_compilation.txt
+ - Compilação dos arquivos do aluno na pasta fila ok!
+ - Arquivo de output gerado: Resultados/Aluno/fila/result_compilation.txt
+ - Compilação dos arquivos do aluno na pasta reserva ok!
+ - Arquivo de output gerado: Resultados/Aluno/reserva/result_compilation.txt
+ - Compilação dos arquivos do aluno na pasta economica ok!
+ - Arquivo de output gerado: Resultados/Aluno/economica/result_compilation.txt
+ - Arquivos Compilados: ok!
+
+LINKANDO OS ARQUIVOS COMPILADOS:
+ - Pasta main:
+ - Gerando o binário prog linkando com o(s) arquivo(s) main/*.o
+ - Arquivos Linkados: Ok! Binário prog gerado com sucesso.
+ - Arquivo de output gerado: Resultados/Aluno/main/result_linking.txt
+ - Pasta completo:
+ - Gerando o binário prog linkando com o(s) arquivo(s) completo/*.o
+ - Arquivos Linkados: Ok! Binário prog gerado com sucesso.
+ - Arquivo de output gerado: Resultados/Aluno/completo/result_linking.txt
+ - Pasta fila:
+ - Gerando o binário prog linkando com o(s) arquivo(s) fila/*.o
+ - Arquivos Linkados: Ok! Binário prog gerado com sucesso.
+ - Arquivo de output gerado: Resultados/Aluno/fila/result_linking.txt
+ - Pasta reserva:
+ - Gerando o binário prog linkando com o(s) arquivo(s) reserva/*.o
+ - Arquivos Linkados: Ok! Binário prog gerado com sucesso.
+ - Arquivo de output gerado: Resultados/Aluno/reserva/result_linking.txt
+ - Pasta economica:
+ - Gerando o binário prog linkando com o(s) arquivo(s) economica/*.o
+ - Arquivos Linkados: Ok! Binário prog gerado com sucesso.
+ - Arquivo de output gerado: Resultados/Aluno/economica/result_linking.txt
+
+EXECUTANDO O VALGRIND EM CADA CASO:
+ - Pasta main / Caso 1:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/1/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 57, frees: 57, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta main / Caso 10:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/10/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 245, frees: 244, errors: 1 | Desconto do valgrind 50.00%
+ - Resultado para o saida.txt: Incorreto! Peso: 0.0
+ - Nota para o Caso (soma dos pesos): 0 (soma total) - 50.0% (desconto do valgrind) = 0 de 10 pontos.
+ - Pasta main / Caso 2:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/2/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 58, frees: 58, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta main / Caso 3:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/3/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 3,029, frees: 3,029, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta main / Caso 4:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/4/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 56, frees: 56, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta main / Caso 5:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/5/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 58, frees: 52, errors: 2 | Desconto do valgrind 50.00%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 50.0% (desconto do valgrind) = 5.00 de 10 pontos.
+ - Pasta main / Caso 6:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/6/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 101, frees: 101, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta main / Caso 7:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/7/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 68, frees: 68, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta main / Caso 8:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/8/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 68, frees: 68, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta main / Caso 9:
+ - Arquivo de output gerado: Resultados/Aluno/main/Casos/9/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 78, frees: 78, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Nota para a pasta main (máximo 7.50) - 85.00 de 100 - 85.00% de 7.50: 6.37.
+ -----
+ - Pasta completo / Caso 1:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/1/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 58, frees: 58, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta completo / Caso 10:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/10/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 405, frees: 404, errors: 1 | Desconto do valgrind 50.00%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 50.0% (desconto do valgrind) = 5.00 de 10 pontos.
+ - Pasta completo / Caso 2:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/2/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 59, frees: 59, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta completo / Caso 3:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/3/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 3,030, frees: 3,030, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta completo / Caso 4:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/4/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 57, frees: 57, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta completo / Caso 5:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/5/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 59, frees: 53, errors: 2 | Desconto do valgrind 50.00%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 50.0% (desconto do valgrind) = 5.00 de 10 pontos.
+ - Pasta completo / Caso 6:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/6/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 102, frees: 102, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta completo / Caso 7:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/7/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 85, frees: 85, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta completo / Caso 8:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/8/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 90, frees: 90, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta completo / Caso 9:
+ - Arquivo de output gerado: Resultados/Aluno/completo/Casos/9/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 108, frees: 108, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Nota para a pasta completo (máximo 0.0) - 90.00 de 100 - 90.00% de 0.0: 0.
+ -----
+ - Pasta fila / Caso 1:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/1/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 88, frees: 88, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta fila / Caso 10:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/10/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 280, frees: 280, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta fila / Caso 2:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/2/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 89, frees: 89, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta fila / Caso 3:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/3/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 6,009, frees: 6,009, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta fila / Caso 4:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/4/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 77, frees: 77, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta fila / Caso 5:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/5/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 79, frees: 79, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta fila / Caso 6:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/6/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 169, frees: 169, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta fila / Caso 7:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/7/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 83, frees: 83, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta fila / Caso 8:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/8/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 83, frees: 83, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta fila / Caso 9:
+ - Arquivo de output gerado: Resultados/Aluno/fila/Casos/9/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 87, frees: 87, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Nota para a pasta fila (máximo 1.00) - 100.00 de 100 - 100.00% de 1.00: 1.00.
+ -----
+ - Pasta reserva / Caso 1:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/1/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 87, frees: 87, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta reserva / Caso 10:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/10/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 487, frees: 487, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta reserva / Caso 2:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/2/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 88, frees: 88, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta reserva / Caso 3:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/3/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 6,008, frees: 6,008, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta reserva / Caso 4:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/4/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 76, frees: 76, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta reserva / Caso 5:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/5/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 78, frees: 78, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta reserva / Caso 6:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/6/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 168, frees: 168, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta reserva / Caso 7:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/7/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 107, frees: 107, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta reserva / Caso 8:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/8/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 117, frees: 117, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta reserva / Caso 9:
+ - Arquivo de output gerado: Resultados/Aluno/reserva/Casos/9/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 135, frees: 135, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Nota para a pasta reserva (máximo 1.00) - 100.00 de 100 - 100.00% de 1.00: 1.00.
+ -----
+ - Pasta economica / Caso 1:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/1/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 87, frees: 87, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta economica / Caso 10:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/10/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 314, frees: 314, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta economica / Caso 2:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/2/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 88, frees: 88, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta economica / Caso 3:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/3/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 6,008, frees: 6,008, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta economica / Caso 4:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/4/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 76, frees: 76, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta economica / Caso 5:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/5/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 78, frees: 78, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta economica / Caso 6:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/6/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 168, frees: 168, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta economica / Caso 7:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/7/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 88, frees: 88, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta economica / Caso 8:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/8/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 88, frees: 88, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Pasta economica / Caso 9:
+ - Arquivo de output gerado: Resultados/Aluno/economica/Casos/9/result_valgrind.txt.
+ - Valgrind: Ok! allocs: 94, frees: 94, errors: 0 | Desconto do valgrind: 0.0%
+ - Resultado para o saida.txt: Ok! Peso: 10
+ - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
+ - Nota para a pasta economica (máximo 0.50) - 100.00 de 100 - 100.00% de 0.50: .50.
+ -----
+
+#######################################
+RESULTADOS FINAIS
+#######################################
+
+----------------------------------------------------------------------------
+Aluno: Aluno
+ - Arquivos Esperados Corretos: 7 de 7
+ - Pastas Compiladas Corretamente: 5 de 5 
+ - Pastas Linkadas Corretamente: 5 de 5
+ - Teste main
+ - Resultados corretos: 9 de 10
+ - Valgrinds corretos: 8 de 10
+ - Nota de Aluno para o teste main: 6.37
+ - Teste completo
+ - Resultados corretos: 10 de 10
+ - Valgrinds corretos: 8 de 10
+ - Nota de Aluno para o teste completo: 0
+ - Teste fila
+ - Resultados corretos: 10 de 10
+ - Valgrinds corretos: 10 de 10
+ - Nota de Aluno para o teste fila: 1.00
+ - Teste reserva
+ - Resultados corretos: 10 de 10
+ - Valgrinds corretos: 10 de 10
+ - Nota de Aluno para o teste reserva: 1.00
+ - Teste economica
+ - Resultados corretos: 10 de 10
+ - Valgrinds corretos: 10 de 10
+ - Nota de Aluno para o teste economica: .50
+ - Nota de Aluno: 0+(1.00)+(1.00)+(.50)+(6.37)+(0)
+ - Nota de Aluno: 8.87
+
+----------------------------------------------------------------------------
+
+Arquivo CSV Resultado.csv com os resultados finais foi gerado na pasta raíz!
+
+
+
