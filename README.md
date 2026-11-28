@@ -1,16 +1,48 @@
-# SkyManager - Template de implementação do Trabalho Prático 2025/2
+# ✈️ SkyManager - Sistema de Gerenciamento de Operações Aéreas
 
-Neste repositório você encontra o template de código para implementação do Trabalho Prático - Etapa 1 da disciplina de Programação II.
+Implementação do Trabalho Prático (Etapa 1) desenvolvido para a disciplina de **Programação II (2025/2)** do Departamento de Informática da **Universidade Federal do Espírito Santo (UFES)**.
 
-Informações relevantes:
+## 📋 Sobre o Projeto
 
-- O funcionamento deste repositório é idêntico ao fornecido nos [exercícios gerais](https://github.com/prog-II-ufes/exercicios-gerais). Para mais detalhes, consulte as instruções contida no [README daquele repositório](https://github.com/prog-II-ufes/exercicios-gerais).
+O **SkyManager** é um protótipo simplificado de um sistema de gestão de operações aéreas implementado em **linguagem C**. O sistema tem como foco controlar digitalmente as operações de uma companhia aérea, gerenciando dados como voos diários, passageiros transportados, funcionários atuando em turnos, reservas e alocação de aeronaves.
 
-- A descrição completa do trabalho está disponível no Classroom da disciplina.
+## 🎯 Objetivos e Conceitos Aplicados
 
-- Mais casos de teste podem ser liberados em breve. Porém, é altamente recomendado que vocês criem seus próprios casos para garantir que o código está funcionando corretamente.
+Este projeto coloca em prática os conceitos fundamentais abordados ao longo da disciplina:
+- **Tipos Abstratos de Dados (TADs):** Construção de TADs opacos e genéricos para garantir o encapsulamento e a modularização do código.
+- **Alocação Dinâmica de Memória:** Gerenciamento eficiente de ponteiros e memória em tempo de execução (sem vazamentos de memória).
+- **Modularização:** Separação clara entre arquivos de cabeçalho (`.h`) e implementação (`.c`).
 
-- Caso algo seja atualizado no template, vocês serão notificados.
+## 🛠️ Como Compilar e Executar
 
-Qualquer dúvida ou problema, entre em contato com os monitores e/ou professores.
+Para compilar o projeto utilizando o `gcc` (ou o `Makefile` disponível no repositório):
 
+```bash
+# Caso possua Makefile na raiz:
+make
+
+# Ou compilando manualmente todos os arquivos .c:
+gcc -Wall -Wextra -g *.c -o skymanager
+```
+
+Para executar o programa:
+
+```bash
+./skymanager
+```
+
+*(Opcional: Para testar utilizando redirecionamento de entrada/saída ou verificar vazamento de memória com Valgrind)*:
+```bash
+valgrind --leak-check=full ./skymanager < entrada.txt > saida.txt
+```
+
+## 📁 Estrutura do Repositório
+
+- `src/` ou arquivos `.c`: Implementação das funções e lógica dos TADs.
+- `include/` ou arquivos `.h`: Interfaces e definições dos TADs opacos/genéricos.
+- `main.c`: Ponto de entrada e controle principal do fluxo do sistema.
+- `Makefile`: Script para automação da compilação.
+
+## 👨‍💻 Autor(a)
+
+Desenvolvido por **Hydrech Mahoungou** — Graduação em Engenharia de Computação (UFES).
